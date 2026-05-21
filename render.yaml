@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: lead-distribution
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false # Tells Render this variable is required but must be filled out in the dashboard dashboard manually

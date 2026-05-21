@@ -2,12 +2,14 @@
   "name": "lead-distribution",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "node server.js",
     "build": "next build",
     "start": "NODE_ENV=production node server.js",
     "lint": "eslint",
-    "seed": "node --env-file=.env.local scripts/seed.js"
+    "seed": "node --env-file=.env.local scripts/seed.js",
+    "test": "node scripts/test-all.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",
